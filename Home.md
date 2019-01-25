@@ -60,3 +60,5 @@ end
 ## Motivation
 
 When this library was originally written, the command line parsing libraries available for Ruby were extremely limited and caught up in academic justifications for not subclassing the `Hash` class. The result, in practice, was that everyone would immediately convert everything into a hash manually within their code. With this library you no longer have to fiddle with that, because you're dealing with a hash.
+
+Other more feature-filled command line libraries have come along since then, but I still use this for its simplicity. I hope you find it easy to use as well.
