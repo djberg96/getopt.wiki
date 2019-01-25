@@ -6,7 +6,7 @@ The getopt gem is a simple command line parsing library. It provides two classes
 
 `gem install getopt`
 
-## Using Getopt::Std
+### Using Getopt::Std
 
 ```
 require 'getopt/std'
@@ -26,5 +26,33 @@ if opt["o"]
   case opt["o"]
     # blah, blah, blah
   end
+end
+```
+
+### Using Getopt::Long
+
+```
+require 'getopt/long'
+
+opt = Getopt::Long.getopts(
+  ["--foo", "-f", Getopt::BOOLEAN],
+  ["--bar", "-b", Getopt::REQUIRED]
+)
+   
+# Or, to save your fingers some typing:
+#
+# require "getopt/long"
+# include Getopt
+# opt = Long.getopts(
+#    ["--foo", "-f", BOOLEAN],
+#    ["--bar", "-b", REQUIRED]
+# )
+
+if opt["foo"]
+  # Do something if --foo or -f passed
+end
+
+if opt["b"]
+  # Do something if --bar or -b passed
 end
 ```
