@@ -31,7 +31,7 @@ end
 
 ### Using Getopt::Long
 
-```
+```ruby
 require 'getopt/long'
 
 opt = Getopt::Long.getopts(
