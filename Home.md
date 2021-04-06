@@ -43,6 +43,7 @@ opt = Getopt::Long.getopts(
 
 require "getopt/long"
 include Getopt
+
 opt = Long.getopts(
   ["--foo", "-f", BOOLEAN],
   ["--bar", "-b", REQUIRED]
