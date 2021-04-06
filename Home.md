@@ -8,7 +8,7 @@ The getopt gem is a simple command line parsing library. It provides two classes
 
 ### Using Getopt::Std
 
-```
+```ruby
 require 'getopt/std'
 	
 # Look for -o with argument, and -I and -D boolean arguments
@@ -40,13 +40,13 @@ opt = Getopt::Long.getopts(
 )
    
 # Or, to save your fingers some typing:
-#
-# require "getopt/long"
-# include Getopt
-# opt = Long.getopts(
-#    ["--foo", "-f", BOOLEAN],
-#    ["--bar", "-b", REQUIRED]
-# )
+
+require "getopt/long"
+include Getopt
+opt = Long.getopts(
+  ["--foo", "-f", BOOLEAN],
+  ["--bar", "-b", REQUIRED]
+)
 
 if opt["foo"]
   # Do something if --foo or -f passed
