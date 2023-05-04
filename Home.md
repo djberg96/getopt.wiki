@@ -27,6 +27,9 @@ if opt["o"]
     # blah, blah, blah
   end
 end
+
+# Look for multiple switches that require arguments
+opt = Getopt::Std.getopts('d:r:c:') # -d, -r and -c all require an argument.
 ```
 
 ### Using Getopt::Long
